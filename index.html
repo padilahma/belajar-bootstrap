@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Materi Bootstrap Lengkap dengan CDN</title>
+  <!-- Bootstrap CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+</head>
+<body class="p-4">
+
+  <h1 class="text-center mb-4">Materi Bootstrap Lengkap dengan CDN</h1>
+
+  <!-- TYPOGRAPHY -->
+  <section class="mb-5">
+    <h2>Typography</h2>
+    <p class="fs-1">Font size 1 (fs-1)</p>
+    <p class="fs-3">Font size 3 (fs-3)</p>
+    <p class="fst-italic">Italic text</p>
+    <p class="fw-bold">Bold text</p>
+    <p class="text-decoration-underline">Underline text</p>
+    <p class="text-uppercase">Uppercase text</p>
+  </section>
+
+  <!-- COLOR & BACKGROUND -->
+  <section class="mb-5">
+    <h2>Color & Background</h2>
+    <p class="text-primary">Primary text color</p>
+    <p class="text-success">Success text color</p>
+    <p class="bg-warning text-dark p-2">Warning background with dark text</p>
+    <p class="bg-danger text-white p-2">Danger background with white text</p>
+  </section>
+
+  <!-- VISIBILITY -->
+  <section class="mb-5">
+    <h2>Visibility</h2>
+    <p class="d-none d-md-block bg-info text-white p-2">Visible only on medium (md) and up</p>
+    <p class="d-block d-md-none bg-secondary text-white p-2">Visible only on small (sm) and below</p>
+  </section>
+
+  <!-- SHADOW -->
+  <section class="mb-5">
+    <h2>Shadow</h2>
+    <div class="shadow p-3 mb-2 bg-body rounded">Default shadow</div>
+    <div class="shadow-sm p-3 mb-2 bg-body rounded">Small shadow</div>
+    <div class="shadow-lg p-3 mb-2 bg-body rounded">Large shadow</div>
+    <div class="shadow-none p-3 mb-2 bg-body rounded border">No shadow with border</div>
+  </section>
+
+  <!-- BREAKPOINT -->
+  <section class="mb-5">
+    <h2>Breakpoint (Responsive Grid)</h2>
+    <div class="container border p-3">
+      <div class="row">
+        <div class="col-12 col-sm-6 col-md-4 bg-primary text-white p-3">Col 12 / sm-6 / md-4</div>
+        <div class="col-12 col-sm-6 col-md-4 bg-success text-white p-3">Col 12 / sm-6 / md-4</div>
+        <div class="col-12 col-sm-12 col-md-4 bg-warning text-dark p-3">Col 12 / sm-12 / md-4</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEXT UTILITIES -->
+  <section class="mb-5">
+    <h2>Text Utilities</h2>
+    <p class="text-center">Center aligned text</p>
+    <p class="text-end">Right aligned text</p>
+    <p class="text-wrap" style="max-width: 200px;">Text will wrap inside this box, which is 200px wide.</p>
+    <p class="text-break" style="max-width: 100px;">VeryLongWordThatWillBreakTheTextWithoutSpaces</p>
+  </section>
+
+  <!-- SPACING -->
+  <section class="mb-5">
+    <h2>Spacing</h2>
+    <div class="p-3 mb-2 bg-light border">Padding all sides (p-3)</div>
+    <div class="pt-5 mb-2 bg-light border">Padding top only (pt-5)</div>
+    <div class="px-4 mb-2 bg-light border">Padding left & right (px-4)</div>
+    <div class="m-3 bg-light border">Margin all sides (m-3)</div>
+    <div class="mx-auto w-50 bg-secondary text-white p-3">Horizontal margin auto (mx-auto)</div>
+  </section>
+
+  <!-- BORDER -->
+  <section class="mb-5">
+    <h2>Border</h2>
+    <div class="border p-3 mb-2">Simple border</div>
+    <div class="border border-3 border-primary p-3 mb-2">Thick primary border</div>
+    <div class="border border-danger border-top-0 border-start-0 p-3 mb-2">Border only bottom & right</div>
+    <div class="rounded border p-3 mb-2">Rounded border</div>
+    <div class="rounded-circle border p-3 mb-2 d-inline-block">Rounded circle border</div>
+  </section>
+
+  <!-- SIZING -->
+  <section class="mb-5">
+    <h2>Sizing</h2>
+    <div class="w-25 bg-info text-white p-2 mb-2">Width 25%</div>
+    <div class="w-50 bg-success text-white p-2 mb-2">Width 50%</div>
+    <div class="w-75 bg-warning text-dark p-2 mb-2">Width 75%</div>
+    <div class="mw-100 bg-danger text-white p-2 mb-2">Max-width 100%</div>
+    <div class="h-25 bg-primary text-white p-2 mb-2" style="height: 100px;">Height 25% (relative to parent)</div>
+    <div style="height: 100px;" class="h-50 bg-secondary text-white p-2 mb-2">Height 50% (relative to 100px parent)</div>
+  </section>
+
+  <!-- Bootstrap JS Bundle CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
