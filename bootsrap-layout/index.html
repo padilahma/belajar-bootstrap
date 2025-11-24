@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Construction</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <style>
+    /* --- HERO SECTION --- */
+    .hero {
+      background: 
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url('https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1500&q=80')
+        center/cover no-repeat;
+      height: 480px;
+      display: flex;
+      align-items: center;
+      color: white;
+    }
+
+    /* --- FEATURE BOX --- */
+    .feature-box {
+      padding: 25px;
+      border-radius: 10px;
+      background: #ffffff;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: 0.3s;
+    }
+    .feature-box:hover {
+      transform: translateY(-5px);
+    }
+
+    /* --- ABOUT BOX --- */
+    .about-box {
+      background: #0057d9;
+      color: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-light shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">BuildCo</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navmenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#">About</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#">Projects</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="#">Services</a></li>
+        <li class="nav-item"><a class="nav-link text-danger fw-bold" href="#">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="col-md-8">
+      <h1 class="display-5 fw-bold">We Build Stronger Futures</h1>
+      <p class="lead">Trusted by clients for over 30 years in construction & architecture.</p>
+      <button class="btn btn-primary px-4">Our Projects</button>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES SECTION -->
+<section class="py-5">
+  <div class="container">
+    <h3 class="fw-bold text-center mb-4">Why People Choose Us</h3>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="feature-box">
+          <h5 class="fw-bold">Excellent Services</h5>
+          <p>Kami memberikan layanan terbaik dan profesional kepada semua klien.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-box">
+          <h5 class="fw-bold">Qualified Team</h5>
+          <p>Tim kami terdiri dari profesional berpengalaman dan berprestasi.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="feature-box">
+          <h5 class="fw-bold">High Quality Designs</h5>
+          <p>Desain arsitektur modern dengan detail terbaik di kelasnya.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT SECTION (OVERLAP STYLE) -->
+<section class="py-5 position-relative">
+  <div class="container position-relative">
+
+    <!-- FOTO BESAR -->
+    <div class="about-image-wrapper position-relative">
+      <img 
+        src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80"
+        class="img-fluid rounded shadow w-100"
+        style="max-height: 420px; object-fit: cover;"
+      >
+    </div>
+
+    <!-- KOTAK ABOUT NUMPUK -->
+    <div 
+      class="about-box position-absolute"
+      style="
+        top: 50%;
+        right: 30px;
+        transform: translateY(-50%);
+        width: 330px;
+      "
+    >
+      <h4 class="fw-bold mb-3">About Us</h4>
+      <p>More than 30 years we have been trusted in architecture and construction.</p>
+      <p>We are committed to quality, innovation, and reliability.</p>
+      <button class="btn btn-light fw-semibold px-3">Learn More</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-light text-center py-4 mt-4 border-top">
+  <p class="mb-0 text-secondary">© 2025 BuildCo. All rights reserved.</p>
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
